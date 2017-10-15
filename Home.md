@@ -11,4 +11,4 @@ I would like to end up with something that can be used by software developers to
 2. Generate code from it
 
 # Next steps
-Look at the Project and Issues board to see what I'm currently working on.
+Look at the [Project](https://github.com/r-chaves/uml-sm/projects) and [Issues](https://github.com/r-chaves/uml-sm/issues) pages to see what I'm currently working on.
