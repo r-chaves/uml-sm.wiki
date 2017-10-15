@@ -4,7 +4,7 @@ I'm doing this for me, so the primary user is me. But, let's generalize a bit.
 2. Developer - This user may do some detailed design work, but is primarily involved with implementation.
 3. QA / Tester - This user is responsible for verifying that software correctly implements its requirements.
 
-# What are the user (me) needs to be addressed?
+# What are the user needs?
 ## Architect / SW Lead user (UN-A-xxx)
 1. Architects want to use an industry-standard formalism for expressing state-based behaviors (state machines).
 1. Architects want a way to easily express state machines without dealing with "boxes and arrows".
