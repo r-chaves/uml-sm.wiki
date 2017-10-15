@@ -9,7 +9,7 @@ I'm doing this for me, so the primary user is me. But, let's generalize a bit.
 ## Architect / SW Lead user (UN-Arch-xxx)
 1. Architects want to use an industry-standard formalism for expressing state-based behaviors (state machines).
 1. Architects want a way to easily express state machines without dealing with "boxes and arrows".
-1. Architects want to verify state machine models.
+1. Architects want to verify state machine models (i.e. design review).
 1. Architects want to compare a described model to an executable model for the purposes of determining if the design and implementation match.
 
 ## Developer user (UN-Dev-xxx)
