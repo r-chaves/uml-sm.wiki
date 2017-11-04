@@ -4,4 +4,4 @@
     * Windows (7 or higher).
     * Mac OS X (10.12 or higher).
     * Ubuntu Linux 16.04 LTS.
-1. The software shall keep the state machine description agnostic of any execution framework.
+1. The software shall be capable of generating code from a state machine description.
