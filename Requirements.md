@@ -1,4 +1,4 @@
-1. State machines shall be described according to UML 2.5.
+1. The software shall support description of state machines that conform to UML 2.5.
 1. The software shall not require a graphical description of a state machine.
 1. The software shall run on the following platforms
     * Windows (7 or higher).
